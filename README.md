@@ -699,6 +699,7 @@ Test automation is a **key pillar of CI/CD**, ensuring **faster, reliable, and s
 🔹 **[Appium](http://appium.io/)** (Open Source) – **A leading mobile automation tool** for testing native, mobile web, and hybrid apps.  
 🔹 **[Playwright](https://playwright.dev/)** (Open Source) – Modern end-to-end browser automation from Microsoft (Chromium, Firefox, WebKit).  
 🔹 **[Cypress](https://www.cypress.io/)** (Open Source & Paid) – Developer-loved E2E testing framework with time-travel debugging.  
+🔹 **[Hercules](https://github.com/test-zeus-ai/testzeus-hercules)** (Open Source) – AI QA agent that explores web apps in a real browser, reports only bugs it can reproduce, and exports passing runs as plain Playwright tests for CI.  
 🔹 **[JMeter](https://jmeter.apache.org/)** (Open Source) – **A powerful performance testing tool** used to simulate real-world loads on web applications.  
 🔹 **[K6](https://k6.io/)** (Open Source & Cloud) – Scriptable load testing for engineering teams (Grafana k6).  
 🔹 **[Locust](https://locust.io/)** (Open Source) – Scalable load testing written in plain Python.  
