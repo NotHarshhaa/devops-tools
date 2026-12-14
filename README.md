@@ -305,6 +305,7 @@ Cloud cost management tools **help organizations monitor, analyze, and optimize 
 🔹 **[OpenCost](https://www.opencost.io/)** (Open Source) – Vendor-neutral, CNCF-hosted cost monitoring for Kubernetes and cloud spend.  
 🔹 **[AWS Cost Explorer](https://aws.amazon.com/aws-cost-management/aws-cost-explorer/)** (AWS Service) – Visualize, understand, and forecast AWS spending.  
 🔹 **[Azure Cost Management](https://azure.microsoft.com/en-us/products/cost-management)** (Azure Service) – Monitor and optimize Azure cloud costs.  
+🔹 **[Azure Bill Check](https://github.com/bgwinanature/azure-bill-check)** (Open Source) – Compare Azure usage charges around a change in local FOCUS CSV files and flag missing days.\
 🔹 **[Apptio Cloudability](https://www.apptio.com/products/cloudability/)** (Enterprise) – FinOps platform for multi-cloud cost visibility and optimization.  
 🔹 **[Spot by NetApp](https://spot.io/)** (Free & Enterprise) – Cloud cost optimization with automated spot-instance orchestration.  
 
