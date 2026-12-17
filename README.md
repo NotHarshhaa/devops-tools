@@ -251,6 +251,7 @@ Code analysis tools **identify bugs, security flaws, and code quality issues** b
 🔹 **[Octopus Deploy](https://octopus.com/)** (Free & Enterprise) – Release management and deployment automation with runbooks.  
 🔹 **[Harness CD](https://www.harness.io/products/continuous-delivery)** (Free & Enterprise) – AI-driven deployments with canary analysis and continuous verification.  
 🔹 **[Argo Rollouts](https://argoproj.github.io/argo-rollouts/)** (Open Source) – Progressive delivery controller for Kubernetes (blue-green & canary).  
+🔹 **[Worre](https://worre.dev/)** (Free for developers) – Windows app that shows the latest recorded deployment per environment and pending approvals for Azure DevOps Services YAML pipelines.
 
 ---
 
