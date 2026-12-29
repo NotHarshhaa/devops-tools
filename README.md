@@ -371,6 +371,7 @@ Secret management tools **secure sensitive data** such as API keys, passwords, c
 🔹 **[Infisical](https://infisical.com/)** (Open Source & Paid) – Open-source secret manager with a modern UI, CI/CD sync, and secret rotation.  
 🔹 **[Doppler](https://www.doppler.com/)** (Free & Paid) – Cloud-native secrets platform with environment-level sync and audit trails.  
 🔹 **[CyberArk Conjur](https://www.conjur.org/)** (Open Source & Enterprise) – Machine-identity-based secrets management for CI/CD and containers.  
+🔹 **[az2aws](https://github.com/kuma0128/az2aws)** (Open Source) – Obtains and refreshes temporary AWS role credentials through Microsoft Entra ID using SAML and browser-based MFA.
 
 ---
 
