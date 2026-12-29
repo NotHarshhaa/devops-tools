@@ -997,6 +997,13 @@ export const CATEGORIES: ToolCategory[] = [
         description: "Native secret management object in Kubernetes.",
         type: "Open Source",
       },
+      {
+        name: "az2aws",
+        url: "https://github.com/kuma0128/az2aws",
+        description:
+          "Obtains and refreshes temporary AWS role credentials through Microsoft Entra ID using SAML and browser-based MFA.",
+        type: "Open Source",
+      },
     ],
   },
   {
