@@ -301,6 +301,13 @@ export const CATEGORIES: ToolCategory[] = [
     color: "bg-gradient-to-br from-red-500 to-pink-600",
     tools: [
       {
+        name: "Worre",
+        url: "https://worre.dev/",
+        description:
+          "See which build reached each Azure DevOps Environment and which build is waiting for approval.",
+        type: "Free for developers",
+      },
+      {
         name: "Jenkins",
         url: "https://www.jenkins.io/",
         description: "Open-source automation server for CI/CD pipelines.",
